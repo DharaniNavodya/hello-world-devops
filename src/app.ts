@@ -5,7 +5,7 @@ const app = express();
 
 // Normal application endpoint
 app.get("/", (req, res) => {
-    res.send("Hello World! Welcome to Docker v2.");
+    res.send("Hello World! Welcome to Docker v3. CI/CD works!");
 });
 
 // Custom 404 handler

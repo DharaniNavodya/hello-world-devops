@@ -10,7 +10,7 @@ describe("GET /", () => {
         expect(response.status).toBe(200);
 
         expect(response.text).toBe(
-            "Hello World! Welcome to Docker v2."
+            "Hello World! Welcome to Docker v3. CI/CD works!"
         );
     });
 
